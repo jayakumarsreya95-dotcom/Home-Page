@@ -1,0 +1,72 @@
+
+.nav{
+     display: flex;
+     padding: 25px 50px;
+     
+     
+}
+
+       
+
+.nav-links a:hover{
+                under-line: black;
+
+}
+.navbar a{
+      color: black;
+      text-decoration: none;
+      margin-right: 60px;
+      margin-left: 40px;
+      width: 40px;
+      
+}
+button{
+     background-color: green;
+     border-radius: 20px;
+     width: 100px;
+     height: 50px;
+     margin-left: 150px;
+     
+}
+.sprite img{
+     width: 120px;
+     height: 60px;
+     
+}
+.sprite{
+     text-align: center;
+     padding: 30px;
+}
+.box img{
+     width: 1000px;
+}
+.box{
+     text-align: center;
+}
+.box2 img{
+     width: 1000px;
+}
+.box2{
+     text-align: center;
+     padding: 120px;
+}
+.box3 img{
+     width: 1000px;
+}
+.box3{
+     text-align: center;
+}
+.box4 img{
+     width: 1000px;
+}
+.box4{
+     text-align: center;
+     padding: 120px;
+}
+footer img{
+     width: 1500px;
+}
+footer{
+     text-align: centre;
+     margin: 0;
+}
